@@ -4,10 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-       "generate-page": "tsx tools/generate-page.ts"
+       "registration test": "npx playwright test tests/RegistrationTest.spec.ts",
+       "run all test": "npx playwright test"
   },
   "keywords": [],
-  "author": "",
+
   "license": "ISC",
   "devDependencies": {
     "@playwright/test": "^1.61.1",
