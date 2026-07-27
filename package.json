@@ -4,11 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-       "registration test": "npx playwright test tests/RegistrationTest.spec.ts",
-       "run all test": "npx playwright test"
+    "registration test": "npx playwright test tests/RegistrationTest.spec.ts",
+    "run all test": "npx playwright test"
   },
   "keywords": [],
-
   "license": "ISC",
   "devDependencies": {
     "@playwright/test": "^1.61.1",
@@ -19,6 +18,7 @@
   "dependencies": {
     "@faker-js/faker": "^10.5.0",
     "csv-parse": "^7.0.1",
+    "luxon": "^3.7.2",
     "xlsx": "^0.18.5"
   }
 }
